@@ -10,7 +10,7 @@ menu = """
     <a href="/contato/">Contato</a> |
     <a href="/ajuda/">Ajuda</a> |
     <a href="/exibir_item/">Item</a> |
-    <a href="/dia_semana/">Dia da semana</a>
+    <a href="/dia_semana/1/">Dia da Semana</a>
 </nav>
 """
 
@@ -42,9 +42,7 @@ def dia_semana(request, numero):
         6: "Sábado",
         7: "Domingo"
     }
+    resultado = dias.get(numero, "Dia inválido")
+    return HttpResponse(menu + f"<h1>Dia da Semana</h1><p>O dia passado {numero} corresponde a: {resultado}</p>")
     
-    # Validação do parâmetro
-    if numero not in dias:
-        raise Http404("Número inválido. Use um inteiro de 1 a 7.")
-        
-    return HttpResponse(f"{dias[numero]}")
+    
