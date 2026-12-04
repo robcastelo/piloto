@@ -9,8 +9,8 @@ menu = """
     <a href="/sobre/">Sobre</a> |
     <a href="/contato/">Contato</a> |
     <a href="/ajuda/">Ajuda</a> |
-    <a href="/item/1/">Exibir Item</a> |
-    <a href="/dia_semana/1/">Dia da Semana</a>
+    <a href="/exibir_item/">Item</a> |
+    <a href="/dia_semana/">Dia da semana</a>
 </nav>
 """
 
