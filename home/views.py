@@ -1,4 +1,4 @@
-
+from django.shortcuts import render
 from django.http import HttpResponse, Http404
 from django.views.decorators.http import require_GET
 from django.http import JsonResponse
@@ -9,7 +9,8 @@ menu = """
     <a href="/sobre/">Sobre</a> |
     <a href="/contato/">Contato</a> |
     <a href="/ajuda/">Ajuda</a> |
-    <a href="/exibir_item/">Item</a> |
+    <a href="/exibir_item/1/">Exibir Item</a> |
+    <a href="/perfil/1/">Perfil</a> |
     <a href="/dia_semana/1/">Dia da Semana</a>
 </nav>
 """
@@ -26,10 +27,11 @@ def contato(request):
 def ajuda(request):
     return HttpResponse(menu + "<h1>Ajuda</h1><p>Esta é a página de ajuda.</p>")
 
-#@require_GET
 def exibir_item(request, id):
-    return render(request, exibir_item.html,{'id': id})
-    
+    return render(request, "exibir_item.html", {'id': id})
+
+def perfil(request, usuario):
+    return render(request, "perfil.html", {'usuario': usuario})
     
 def dia_semana(request, numero):
     # Dicionário mapeando o número para o dia da semana
