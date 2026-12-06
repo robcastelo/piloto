@@ -46,12 +46,4 @@ def dia_semana(request, numero):
     }
     resultado = dias.get(numero, "Dia inválido")
     return HttpResponse(menu + f"<h1>Dia da Semana</h1><p>O dia passado {numero} corresponde a: {resultado}</p>")
-    
-        6: "Sábado",
-        7: 
-        
-    }
-    resultado = dias.get(numero, "Dia inválido")
-    return HttpResponse(menu + f"<h1>Dia da Semana</h1><p>O dia passado {numero} corresponde a: {resultado}</p>")
-    
-    
+     
