@@ -36,13 +36,20 @@ def perfil(request, usuario):
 def dia_semana(request, numero):
     # Dicionário mapeando o número para o dia da semana
     dias = {
-        1: "Segunda-feira",
-        2: "Terça-feira",
-        3: "Quarta-feira",
-        4: "Quinta-feira",
-        5: "Sexta-feira",
+        1: "Domingo",
+        2: "Segunda-feira",
+        3: "Terça-feira",
+        4: "Quarta-feira",
+        5: "Quinta-feira",
+        6: "Sexta-feira",
+        7: "Sábado"
+    }
+    resultado = dias.get(numero, "Dia inválido")
+    return HttpResponse(menu + f"<h1>Dia da Semana</h1><p>O dia passado {numero} corresponde a: {resultado}</p>")
+    
         6: "Sábado",
-        7: "Domingo"
+        7: 
+        
     }
     resultado = dias.get(numero, "Dia inválido")
     return HttpResponse(menu + f"<h1>Dia da Semana</h1><p>O dia passado {numero} corresponde a: {resultado}</p>")
