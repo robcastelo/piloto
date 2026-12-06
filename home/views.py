@@ -10,7 +10,7 @@ menu = """
     <a href="/contato/">Contato</a> |
     <a href="/ajuda/">Ajuda</a> |
     <a href="/exibir_item/1/">Exibir Item</a> |
-    <a href="/perfil/1/">Perfil</a> |
+    <a href="/perfil/usuario/">Perfil</a> |
     <a href="/dia_semana/1/">Dia da Semana</a>
 </nav>
 """
